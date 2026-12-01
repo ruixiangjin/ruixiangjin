@@ -12,6 +12,12 @@
 ### 应用
 
 <p>
+  <img src="./assets/project-allocraft.svg" alt="" align="left" width="60" height="48">
+  <strong><a href="https://github.com/ruixiangjin/AlloCraft">AlloCraft</a></strong><br>
+  大学生智能排课 Web 应用，支持个人偏好优化、双人联合排课和课表分享。
+</p>
+
+<p>
   <img src="./assets/project-lorong.png" alt="" align="left" width="60" height="48">
   <strong><a href="https://github.com/ruixiangjin/LorongTea">Lorong Tea</a></strong><br>
   Android 茶饮点单应用，支持选店自提、限时抢购和门店订单管理。
