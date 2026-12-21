@@ -1,0 +1,73 @@
+name: Refresh profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Generate cards from GitHub data
+        uses: seijikohara/profile-cards-action@5721aa6607eb242cf43b0d7fa723167719451ebd # v0.0.5
+        with:
+          github-token: ${{ github.token }}
+          username: ruixiangjin
+          cards: contributions,overview,rhythm,languages,lifetime,composition
+          output-dir: assets/profile-cards
+          themes: light,dark
+          commit: false
+      - name: Validate and publish card layout
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          cards = ["contributions", "overview", "rhythm", "languages", "lifetime", "composition"]
+          for name in cards:
+              for theme in ["light", "dark"]:
+                  p = Path(f"assets/profile-cards/{name}.{theme}.svg")
+                  assert p.is_file() and p.stat().st_size > 200, str(p)
+          def picture(name, alt):
+              return (
+                  f'<picture>\n'
+                  f'  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/{name}.dark.svg">\n'
+                  f'  <img src="./assets/profile-cards/{name}.light.svg" alt="{alt}" width="100%">\n'
+                  f'</picture>'
+              )
+          body = '\n\n'.join([
+              picture("contributions", "Isometric contribution calendar and streaks"),
+              picture("overview", "GitHub activity and public metrics"),
+              "### Coding patterns",
+              picture("rhythm", "Contribution rhythm by weekday and month"),
+              picture("languages", "Public repository language treemap"),
+              '<details>\n<summary>Activity history and contribution breakdown</summary>\n\n' +
+              picture("lifetime", "Contribution history by year") + '\n\n' +
+              picture("composition", "Contribution composition by year") + '\n\n</details>'
+          ])
+          p = Path("README.md")
+          text = p.read_text()
+          start = "<!-- PROFILE-CARDS:START -->"
+          end = "<!-- PROFILE-CARDS:END -->"
+          assert text.count(start) == text.count(end) == 1
+          before, rest = text.split(start)
+          _, after = rest.split(end)
+          p.write_text(before + start + "\n" + body + "\n" + end + after)
+          PY
+          git add README.md assets/profile-cards
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile visualizations'
+          git push
