@@ -1,3 +1,10 @@
-# Profile maintenance
+# Profile README
 
-Edit `content/profile.json` for copy and links, and `themes/editorial-skeuomorphic/tokens.json` for palette changes. Run `node scripts/build.mjs` from the repository root to regenerate README.md and the four SVG assets. No npm dependencies, external image services, or Actions are required. The visual templates are in `scripts/build.mjs`; replace them to change the layout. The timetable illustration is deliberately schematic and should be replaced with an approved real screenshot when available. Old assets are retained for rollback.
+Edit README.md directly. It uses native Markdown and existing dynamic SVG widgets, not custom banners or illustrations.
+
+- Skill icons: https://github.com/tandpfun/skill-icons
+- Summary cards: https://github.com/vn7n24fzkq/github-profile-summary-cards
+- Streak stats: https://github.com/DenverCoder1/github-readme-streak-stats
+- Activity graph: https://github.com/Ashutosh00710/github-readme-activity-graph
+
+The widgets are hosted by third-party services, so they may be rate-limited or temporarily unavailable. Public statistics may omit private activity. Theme-specific URLs use picture elements. Previous generated visual assets remain in Git history; the old generator is removed to prevent overwriting the new README.
