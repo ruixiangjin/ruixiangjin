@@ -26,16 +26,38 @@ Interested in algorithms, intelligent agents, and building useful software.
 
 <!-- PROFILE-CARDS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ruixiangjin&amp;theme=github-compact&amp;hide_border=true&amp;area=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ruixiangjin&amp;theme=github-light&amp;hide_border=true&amp;area=true" alt="Recent contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg">
+  <img src="./assets/profile-cards/contributions.light.svg" alt="Isometric contribution calendar and streaks" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg">
+  <img src="./assets/profile-cards/overview.light.svg" alt="GitHub activity and public metrics" width="100%">
+</picture>
+
+### Coding patterns
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/rhythm.dark.svg">
+  <img src="./assets/profile-cards/rhythm.light.svg" alt="Contribution rhythm by weekday and month" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg">
+  <img src="./assets/profile-cards/languages.light.svg" alt="Public repository language treemap" width="100%">
 </picture>
 
 <details>
-<summary>GitHub statistics</summary>
+<summary>Activity history and contribution breakdown</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruixiangjin&amp;theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruixiangjin&amp;theme=github" alt="GitHub statistics" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg">
+  <img src="./assets/profile-cards/lifetime.light.svg" alt="Contribution history by year" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/composition.dark.svg">
+  <img src="./assets/profile-cards/composition.light.svg" alt="Contribution composition by year" width="100%">
 </picture>
 
 </details>
