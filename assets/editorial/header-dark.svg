@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="173" viewBox="0 0 880 173" role="img" aria-label="Ruixiang Jin">
+<rect x=".5" y=".5" width="879" height="172" rx="11" fill="#202422" stroke="#424b45"/>
+<g fill="#e9e9e0">
+<text x="32" y="30" font-family="monospace" font-size="12" letter-spacing="2.5">PERSONAL INDEX</text>
+<text x="848" y="30" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="1.5">R / J</text>
+<path d="M32 44H848 M32 48H848" stroke="#424b45"/>
+<text x="29" y="117" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-2">Ruixiang Jin.</text>
+<circle cx="839" cy="111" r="5" fill="#a8c8a8"/>
+<path d="M32 139H848" stroke="#424b45"/>
+<text x="32" y="157" font-family="monospace" font-size="10.5" letter-spacing="1.2" fill="#a3aba2">ALGORITHMS / SOFTWARE ENGINEERING</text>
+<text x="848" y="157" text-anchor="end" font-family="monospace" font-size="10.5" letter-spacing="1.2" fill="#a3aba2">GITHUB PROFILE</text>
+</g></svg>

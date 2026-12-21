@@ -1,41 +1,26 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-dark.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.gif">
-    <img src="./assets/profile-light.gif" alt="ruixiangjin" width="920">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/header-dark.svg">
+  <img alt="Ruixiang Jin" src="./assets/editorial/header-light.svg" width="880">
+</picture>
 
-## 项目
+**Computer Science at Monash University Malaysia**
 
-### 应用
+Interested in algorithms, software engineering, and building useful tools.
 
-<p>
-  <img src="./assets/project-allocraft.svg" alt="" align="left" width="60" height="48">
-  <strong><a href="https://github.com/ruixiangjin/AlloCraft">AlloCraft</a></strong><br>
-  大学生智能排课 Web 应用，支持个人偏好优化、双人联合排课和课表分享。
-</p>
+## AlloCraft
 
-<p>
-  <img src="./assets/project-lorong.png" alt="" align="left" width="60" height="48">
-  <strong><a href="https://github.com/ruixiangjin/LorongTea">Lorong Tea</a></strong><br>
-  Android 茶饮点单应用，支持选店自提、限时抢购和门店订单管理。
-</p>
+*University scheduling, reimagined.*
 
-<p>
-  <img src="./assets/project-medtrack.png" alt="" align="left" width="60" height="48">
-  <strong><a href="https://github.com/ruixiangjin/MedTrack-Pro">MedTrack Pro</a></strong><br>
-  Android 用药与症状记录原型，支持患者记录和临床端查看。
-</p>
+A timetable optimization tool for university students. Build a schedule around your own preferences, or coordinate classes and free time with friends.
 
-<p>
-  <img src="./assets/project-study.png" alt="" align="left" width="60" height="48">
-  <strong><a href="https://github.com/ruixiangjin/courselens-langgraph">CourseLens</a></strong><br>
-  多 Agent 课程复习助手，支持带引用的课程答疑、错题复盘和复习计划。
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial/allocraft-dark.svg">
+  <img alt="Illustrative AlloCraft weekly timetable with preference controls; not a product screenshot" src="./assets/editorial/allocraft-light.svg" width="880">
+</picture>
 
-### 课程资料工具
+- Personal preference optimization
+- Collaborative planning for up to 8 students
+- Constraint-based scheduling and shareable timetables
 
-- [Monash Moodle Downloader](https://github.com/ruixiangjin/monash-moodle-downloader) · 按课程或教学周同步 Moodle 资料。
-- [Monash ED Downloader](https://github.com/ruixiangjin/monash-ed-downloader) · 保存 Ed 的讨论、课程内容和非媒体附件。
+[Explore AlloCraft](https://rxjin.com)
+
